@@ -1,0 +1,212 @@
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom typography and subtle background */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #0e1428;
+}
+
+/* Creating the color scheme */
+:root {
+  --pronto-navy: #0e1428;
+  --pronto-navy-light: #1c2541;
+  --pronto-pink: #f46b92;
+  --pronto-pink-hover: #e0537c;
+}
+
+.navbar-pronto {
+  background-color: var(--pronto-navy);
+}
+
+.navbar-brand-pill {
+  background-color: var(--pronto-pink);
+  color: #ffffff !important;
+  font-weight: 800;
+  padding: 6px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+.navbar-brand-pill span {
+  color: var(--pronto-navy);
+}
+
+
+.hero-pronto {
+  background: radial-gradient(circle at 50% 35%, #232d4f 0%, #0e1428 70%);
+  color: #ffffff;
+  padding-top: 70px;
+  padding-bottom: 50px;
+}
+
+.hero-title-sans {
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  font-size: clamp(2.8rem, 6vw, 4.8rem);
+  letter-spacing: -2px;
+  line-height: 1.05;
+  margin-bottom: 0;
+}
+
+.hero-title-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
+  color: var(--pronto-pink);
+  font-size: clamp(2.8rem, 6vw, 4.8rem);
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+/* Buttons */
+.btn-pink {
+  background-color: var(--pronto-pink);
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  padding: 12px 28px;
+  box-shadow: 0 8px 24px rgba(244, 107, 146, 0.35);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-pink:hover {
+  background-color: var(--pronto-pink-hover);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.btn-hero-link {
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 12px 16px;
+}
+
+.btn-hero-link:hover {
+  color: var(--pronto-pink);
+}
+
+/* Feature cards */
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 16px;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(14, 20, 40, 0.1) !important;
+}
+
+/* Order button */
+.order-pronto {
+  background-color: var(--pronto-navy);
+  color: #ffffff;
+}
+
+/* --- Starter packs --- */
+.pack-card {
+  border-radius: 22px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pack-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(14, 20, 40, 0.1);
+}
+
+.pack-card-dark {
+  background-color: #162042;
+  color: #ffffff;
+}
+
+.pack-card-light {
+  background-color: #f6f6f9;
+  color: #0e1428;
+}
+
+/* Icons */
+.pack-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+}
+
+.pack-icon-dark { background-color: rgba(255, 255, 255, 0.12); }
+.pack-icon-peach { background-color: #fceae1; }
+.pack-icon-lavender { background-color: #e9e8fb; }
+.pack-icon-mint { background-color: #e3f5e8; }
+
+.pack-eyebrow {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--pronto-pink);
+}
+
+.pack-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+/* Checkmarks */
+.pack-list li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 10px;
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+
+.pack-card-dark .pack-list li {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.pack-card-light .pack-list li {
+  color: #4a5165;
+}
+
+.pack-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--pronto-pink);
+  font-weight: 700;
+}
+
+.pack-price {
+  font-size: 1.05rem;
+}
+
+.pack-price strong {
+  font-size: 1.3rem;
+}
+
+.pack-price-sub {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+/* Navy button */
+.btn-navy {
+  background-color: #162042;
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  padding: 12px 20px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-navy:hover {
+  background-color: #243366;
+  color: #ffffff;
+  transform: translateY(-2px);
+}

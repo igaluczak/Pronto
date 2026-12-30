@@ -1,80 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Product Name — Tagline</title>
+  <title>Pronto! Starter Kit</title>
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="exam.css">
 </head>
+
 <body>
-
-<div id="promoBanner" class="bg-dark text-white text-center py-2 px-3 small d-flex justify-content-center align-items-center gap-3">
-  <span>Free shipping on first order (we use cookies to remember your product preferences)</span>
-  <button id="acceptPromoBtn" class="btn btn-sm btn-light py-0 px-2">Got it</button>
-</div>
-
+  <div id="promoBanner" class="bg-dark text-white text-center py-2 px-3 small d-flex justify-content-center align-items-center gap-3">
+    <span>Free shipping on first order (we use cookies to remember your product preferences)</span>
+    <button id="acceptPromoBtn" class="btn btn-sm btn-light py-0 px-2">Got it</button>
+  </div>
 
 
-  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+  <!-- Navigation bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-pronto sticky-top py-3">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="#">PRONTO!</a>
+      <a class="navbar-brand-pill" href="#">Pronto<span>!</span></a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navMenu">
-        <ul class="navbar-nav ms-auto gap-3">
-          <li class="nav-item"><a class="nav-link" href="#features">Why?</a></li>
-          <li class="nav-item"><a class="nav-link" href="#specs">How it works?</a></li>
-          <li class="nav-item"><a class="btn btn-dark btn-sm px-3" href="#order">Order PRONTO!</a></li>
+        <ul class="navbar-nav mx-auto gap-3">
+          <li class="nav-item"><a class="nav-link text-white" href="#features">Why?</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#specifications">How it works?</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#comparison">Offer</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#parents">For Parents</a></li>
         </ul>
+        <a class="btn btn-pink btn-sm px-3 py-2" href="exam-project/buystarterpack.html">Get your Starter Kit now</a>   <!-- stworzyc strone z opisanymi po kolei kitami -->
       </div>
     </div>
   </nav>
 
-  <header class="py-5 bg-light">
-    <div class="container py-4">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-6">
-          <span class="badge bg-dark mb-2">New Release</span>
-          <h1 class="display-4 fw-bold mb-3">You bring the keys, we bring the rest!</h1>
-          <p class="lead text-muted mb-4">
-            Short, clear value proposition explaining what your product does and why someone needs it.
-          </p>
+  <!-- Hero Section -->
+  <header class="hero-pronto text-center">
+    <div class="container">
+      <h1 class="hero-title-sans">You get the keys.</h1>
+      <h2 class="hero-title-serif">We bring the rest.</h2>
 
-      <div class="mb-4">
-          <p class="fw-semibold mb-2">Choose your Kit:</p>
-          <div class="d-flex gap-3">
+      <!-- Buttons -->
+      <div class="d-flex justify-content-center align-items-center gap-3 mb-5">
+        <a href="#packs" class="btn btn-pink">Build my Starter Pack</a>
+        <a href="#features" class="btn-hero-link">What makes it special? &rsaquo;</a>
+      </div>
+
+      <!-- Box Image ZMIENIĆ ZEBY NIE BYŁO RAMKI -->
+      <div class="mx-auto" style="max-width: 420px;">
+        <img src="imgs-exam/box.png" alt="Pronto Starter Pack" class="img-fluid rounded-4 shadow-lg">
+      </div>
+
+      <!-- Cookie - moze zminić na rodzic lub student? zeby pomóc dopasowac marketing i np od razu kierowac rodzica do FOR PARENTS a ucznia do filmiku-->
+      <div class="d-inline-block text-start bg-white bg-opacity-10 rounded-4 px-4 py-3 mb-4">
+        <p class="fw-semibold small mb-2 text-white-50">Are you a student or parent? (saved with cookies):</p>
+        <div class="d-flex gap-4">
           <div class="form-check">
-          <input class="form-check-input" type="radio" name="editionChoice" id="edClassic" value="Classic Matte">
-          <label class="form-check-label" for="edClassic">Student Basic</label>
-      </div>
-        <div class="form-check">
-          <input class="form-check-input" type="radio" name="editionChoice" id="edPro" value="Midnight Pro">
-          <label class="form-check-label" for="edPro">Student Pro</label>
-        </div>
-      </div>
-        <p id="savedChoiceMsg" class="text-success small fw-semibold mt-2 d-none"></p>
-        <button id="resetCookieBtn" type="button" class="btn btn-link btn-sm text-muted p-0 mt-1">Reset saved cookies</button>
-      </div>
-
-
-          <div class="d-flex gap-3">
-            <a href="#order" class="btn btn-dark btn-lg px-4">Buy Now - Basic from $39</a>
-            <a href="#features" class="btn btn-outline-secondary btn-lg px-4">More Kits</a>
+            <input class="form-check-input" type="radio" name="editionChoice" id="edClassic" value="Student Basic">
+            <label class="form-check-label text-white" for="edClassic">Student</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="editionChoice" id="edPro" value="Student Pro">
+            <label class="form-check-label text-white" for="edPro">Parent</label>
           </div>
         </div>
-
-          <!-- Animated box with the essentials flying out -->
-        <div class="col-lg-6 text-center">
-          <img src="imgs/product.jpg" alt="Product Preview" class="img-fluid rounded-4 shadow">
-        </div>
+        <p id="savedChoiceMsg" class="text-warning small fw-semibold mt-2 mb-0 d-none"></p>
+        <button id="resetCookieBtn" type="button" class="btn btn-link btn-sm text-white-50 p-0 mt-1">Reset saved cookies</button>
       </div>
+
     </div>
   </header>
 
+<!-- Starter Pack contents - usunąć ramkę!!! -->
+  <div class="container text-center py-5">
+      <h1 class="hero-title-sans">Everything for night one.</h1>
+      <h2 class="hero-title-serif">In one Starter Pack.</h2>
+    <div class="mx-auto" style="max-width: 420px;">
+        <img src="imgs-exam/boxcontents.png" alt="Pronto Starter Pack Contents" class="img-fluid rounded-4 shadow-lg">
+    </div>
+  </div>
+
+
+<!-- Why Pronto? -->
   <section id="features" class="py-5">
     <div class="container py-4">
       <div class="text-center mb-5">
@@ -101,8 +114,8 @@
         <div class="col-md-4">
           <div class="card h-100 border-0 shadow-sm p-3">
             <div class="card-body">
-              <h5 class="card-title fw-bold">A Hassle-Free exit.</h5>
-              <p class="card-text text-muted">...</p>
+              <h5 class="card-title fw-bold">A Hassle-Free arrival and exit.</h5>
+              <p class="card-text text-muted">Instead of three websites, two shipments and a day at the outskirts of Milan, you get 1 pack, order and delivery. At the end of your stay, we take care of the items you don't need.</p>
             </div>
           </div>
         </div>
@@ -110,56 +123,153 @@
     </div>
   </section>
 
-  <div class="border rounded-3 overflow-auto">
-<table class="table table-striped mb-0">
-  <thead>
+  <!-- How it works? - zmienic wielkość tej foty-->
+<div class="container text-center py-5">
+  <div max-width: 400px; class="mx-auto">
+    <h2 class="hero-title-serif">How it works?  </h2>
+    <img src="imgs-exam/boxcontents.png" class="img-fluid" alt="Pronto Starter Pack Contents">  
+  </div>  
+</div>
+
+
+  <!-- Different types of Starter Packs -->
+  <section id="packs" class="py-5 bg-white">
+    <div class="container py-4">
+      <div class="mb-4">
+        <h2 class="fw-bold display-6 mb-1" style="color: #0e1428;">Pick your Starter Pack.</h2>
+        <p class="text-muted mb-0">Every Pack includes the Student Basic. Add extras in the next step.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Student Basic -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="pack-card pack-card-dark h-100 d-flex flex-column p-4">
+            <div class="pack-icon pack-icon-dark mb-3">📦</div>
+            <p class="pack-eyebrow mb-1">Every student starts here</p>
+            <h3 class="pack-title mb-3">Student Basic</h3>
+            <ul class="pack-list list-unstyled mb-4 flex-grow-1">
+              <li>Bed linen set (single, or double +€29.90)</li>
+              <li>Duvet &amp; pillow</li>
+              <li>Bath towel + small towel</li>
+              <li>Plate, bowl &amp; glass</li>
+              <li>Pan, spatula &amp; cutlery</li>
+            </ul>
+            <p class="pack-price mb-3">3 × <strong>€39.67</strong> <span class="pack-price-sub">· or €119</span></p>
+            <button type="button" class="btn btn-pink w-100 choose-pack-btn" data-pack="Student Basic">Choose Student Basic</button>
+          </div>
+        </div>
+
+        <!-- The Cook -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="pack-card pack-card-light h-100 d-flex flex-column p-4">
+            <div class="pack-icon pack-icon-peach mb-3">🍝</div>
+            <p class="pack-eyebrow mb-1">For the flat-share chef</p>
+            <h3 class="pack-title mb-3">The Cook</h3>
+            <ul class="pack-list list-unstyled mb-4 flex-grow-1">
+              <li>Student Basic</li>
+              <li>Good chef's knife</li>
+              <li>Cutting board</li>
+              <li>Pot + second pan</li>
+              <li>Extra plates, bowls &amp; glasses</li>
+            </ul>
+            <p class="pack-price mb-3">3 × <strong>€53</strong> <span class="pack-price-sub">· or €159</span></p>
+            <button type="button" class="btn btn-navy w-100 choose-pack-btn" data-pack="The Cook">Choose The Cook</button>
+          </div>
+        </div>
+
+        <!-- The Study -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="pack-card pack-card-light h-100 d-flex flex-column p-4">
+            <div class="pack-icon pack-icon-lavender mb-3">📚</div>
+            <p class="pack-eyebrow mb-1">For exam season</p>
+            <h3 class="pack-title mb-3">The Study</h3>
+            <ul class="pack-list list-unstyled mb-4 flex-grow-1">
+              <li>Student Basic</li>
+              <li>Desk lamp</li>
+              <li>Extension cord + EU adapter</li>
+              <li>Notebooks &amp; pens</li>
+              <li>Desk organiser</li>
+            </ul>
+            <p class="pack-price mb-3">3 × <strong>€56.33</strong> <span class="pack-price-sub">· or €169</span></p>
+            <button type="button" class="btn btn-navy w-100 choose-pack-btn" data-pack="The Study">Choose The Study</button>
+          </div>
+        </div>
+
+        <!-- The Explorer -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="pack-card pack-card-light h-100 d-flex flex-column p-4">
+            <div class="pack-icon pack-icon-mint mb-3">🚲</div>
+            <p class="pack-eyebrow mb-1">For seeing Milan</p>
+            <h3 class="pack-title mb-3">The Explorer</h3>
+            <ul class="pack-list list-unstyled mb-4 flex-grow-1">
+              <li>Student Basic</li>
+              <li>Used city bike, checked &amp; serviced</li>
+              <li>Bike lock &amp; lights</li>
+              <li>Compact umbrella</li>
+              <li>Our map of student Milan</li>
+            </ul>
+            <p class="pack-price mb-3">3 × <strong>€93</strong> <span class="pack-price-sub">· or €279</span></p>
+            <button type="button" class="btn btn-navy w-100 choose-pack-btn" data-pack="The Explorer">Choose The Explorer</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feedback -->
+      <p id="selectedPackBanner" class="text-center fw-semibold mt-4 mb-0 d-none" style="color: #0e1428;"></p>
+    </div>
+  </section>
+
+
+  <!-- Table with comparison -->
+<div class="border rounded-3 overflow-auto">
+  <div class="container py-5">
+    <table class="table table-striped mb-0">
+    <thead>
     <tr>
       <th scope="col">-</th>
       <th scope="col">Other shops</th>
       <th scope="col">Pronto!</th>
     </tr>
-  </thead>
-  <tbody>
+    </thead>
+    <tbody>
     <tr>
       <th scope="row">1</th>
       <td>Mark</td>
       <td>Otto</td>
-      <td>@mdo</td>
     </tr>
     <tr>
       <th scope="row">2</th>
       <td>Jacob</td>
       <td>Thornton</td>
-      <td>@fat</td>
     </tr>
     <tr>
       <th scope="row">3</th>
       <td>John</td>
       <td>Doe</td>
-      <td>@social</td>
     </tr>
-  </tbody>
-</table>
+    </tbody>
+  </table>
+  </div>
 </div>
 
 
 
-  <section id="order" class="py-5 bg-dark text-white">
+  <section id="order" class="py-5 order-pronto text-white">
     <div class="container py-4 text-center" style="max-width: 600px;">
-      <h2 class="fw-bold mb-3">Order Your Kit Today</h2>
+      <h2 class="fw-bold mb-3">Order Your Pack Today</h2>
       <p class="text-secondary mb-4">Enter your email to get early access and free shipping.</p>
       <form id="orderForm" class="d-flex gap-2 justify-content-center">
         <input type="email" id="userEmail" class="form-control" placeholder="you@example.com" required>
-        <button type="submit" class="btn btn-light fw-bold px-4">Reserve</button>
+        <button type="submit" class="btn btn-light fw-bold px-4">Order Now</button>
       </form>
-      <p id="formMessage" class="mt-3 text-success fw-semibold d-none">Thank you! Your reservation is confirmed.</p>
+      <p id="formMessage" class="mt-3 text-success fw-semibold d-none">Thank you! Your order is confirmed.</p>
     </div>
   </section>
 
   <!-- 5. FOOTER -->
   <footer class="py-4 border-top text-center text-muted small">
     <div class="container">
-      &copy; 2026 Brand Name. Created for Web Communication.
+      &copy; 2026 Pronto!. Web Communication exam 2026.
     </div>
   </footer>
 
