@@ -31,9 +31,10 @@
       <div class="collapse navbar-collapse" id="navMenu">
         <ul class="navbar-nav mx-auto gap-3">
           <li class="nav-item"><a class="nav-link text-white" href="#features">Why?</a></li>
-          <li class="nav-item"><a class="nav-link text-white" href="#specifications">How it works?</a></li>
-          <li class="nav-item"><a class="nav-link text-white" href="#comparison">Offer</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#video">How it works?</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#packs">Offer</a></li>
           <li class="nav-item"><a class="nav-link text-white" href="#parents">For Parents</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#faq">FAQ</a></li>
         </ul>
         <a class="btn btn-pink btn-sm px-3 py-2" href="exam-project/buystarterpack.html">Get your Starter Kit now</a>   <!-- stworzyc strone z opisanymi po kolei kitami -->
       </div>
@@ -91,8 +92,8 @@
   <section id="features" class="py-5">
     <div class="container py-4">
       <div class="text-center mb-5">
-        <h2 class="fw-bold">Why PRONTO!</h2>
-        <p class="text-muted">Made for Milan. Made for arriving.</p>
+        <p class="diff-eyebrow mb-2">WHY PRONTO?</p>
+        <h2 class="fw-bold display-5 mb-0" style="color: #0e1428; letter-spacing: -1.5px;">Made for Milan. Made for arriving.</h2>
       </div>
       <div class="row g-4">
         <div class="col-md-4">
@@ -123,13 +124,71 @@
     </div>
   </section>
 
+<!-- Table - what makes Pronto different -->
+    <div class="container py-4">
+      <div class="text-center mb-5 mx-auto" style="max-width: 720px;">
+        <p class="diff-eyebrow mb-2">WHAT MAKES PRONTO SPECIAL?</p>
+        <h2 class="fw-bold display-5 mb-0" style="color: #0e1428; letter-spacing: -1.5px;">
+          Other shops sell you products.<br>We get you through Night One.
+        </h2>
+      </div>
+
+      <div class="diff-table-wrapper mx-auto" style="max-width: 960px;">
+        <div class="table-responsive">
+          <table class="table diff-table mb-0">
+            <thead>
+              <tr>
+                <th scope="col" style="width: 30%;"></th>
+                <th scope="col" style="width: 35%;">Other shops</th>
+                <th scope="col" class="pronto-col-head" style="width: 35%;">Pronto!</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Fiscal code</th>
+                <td>Needed for home delivery</td>
+                <td class="pronto-col">Not needed</td>
+              </tr>
+              <tr>
+                <th scope="row">Delivery time</th>
+                <td>A 2-day window, or pick it up yourself</td>
+                <td class="pronto-col">A one-hour slot right after you get your keys</td>
+              </tr>
+              <tr>
+                <th scope="row">How many orders</th>
+                <td>Several shops, several deliveries</td>
+                <td class="pronto-col">One starter pack and delivery</td>
+              </tr>
+              <tr>
+                <th scope="row">Made for</th>
+                <td>Anyone, anywhere</td>
+                <td class="pronto-col">Students moving to Milan</td>
+              </tr>
+              <tr>
+                <th scope="row">When you leave</th>
+                <td>It's yours to get rid of</td>
+                <td class="pronto-col">Pass it on: €5 back or €10 for a friend</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+
   <!-- How it works? - zmienic wielkość tej foty-->
-<div class="container text-center py-5">
-  <div max-width: 400px; class="mx-auto">
-    <h2 class="hero-title-serif">How it works?  </h2>
-    <img src="imgs-exam/boxcontents.png" class="img-fluid" alt="Pronto Starter Pack Contents">  
-  </div>  
-</div>
+<section id="video" class="py-5">
+  <div class="container text-center py-5">
+    <div class="mx-auto" style="max-width: 720px;">
+      <h2 class="hero-title-sans mb-4">How it works?</h2>
+
+      <video class="w-100 rounded-4 shadow" controls playsinline">
+        <source src="imgs-exam/how-it-works.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+</section>
 
 
   <!-- Different types of Starter Packs -->
@@ -155,7 +214,7 @@
               <li>Pan, spatula &amp; cutlery</li>
             </ul>
             <p class="pack-price mb-3">3 × <strong>€39.67</strong> <span class="pack-price-sub">· or €119</span></p>
-            <button type="button" class="btn btn-pink w-100 choose-pack-btn" data-pack="Student Basic">Choose Student Basic</button>
+            <button type="button" class="btn btn-pink w-100 choose-pack-btn" data-pack="Student Basic" data-price="119">Choose Student Basic</button>
           </div>
         </div>
 
@@ -173,7 +232,7 @@
               <li>Extra plates, bowls &amp; glasses</li>
             </ul>
             <p class="pack-price mb-3">3 × <strong>€53</strong> <span class="pack-price-sub">· or €159</span></p>
-            <button type="button" class="btn btn-navy w-100 choose-pack-btn" data-pack="The Cook">Choose The Cook</button>
+            <button type="button" class="btn btn-navy w-100 choose-pack-btn" data-pack="The Cook" data-price="159">Choose The Cook</button>
           </div>
         </div>
 
@@ -191,7 +250,7 @@
               <li>Desk organiser</li>
             </ul>
             <p class="pack-price mb-3">3 × <strong>€56.33</strong> <span class="pack-price-sub">· or €169</span></p>
-            <button type="button" class="btn btn-navy w-100 choose-pack-btn" data-pack="The Study">Choose The Study</button>
+            <button type="button" class="btn btn-navy w-100 choose-pack-btn" data-pack="The Study" data-price="169">Choose The Study</button>
           </div>
         </div>
 
@@ -209,7 +268,7 @@
               <li>Our map of student Milan</li>
             </ul>
             <p class="pack-price mb-3">3 × <strong>€93</strong> <span class="pack-price-sub">· or €279</span></p>
-            <button type="button" class="btn btn-navy w-100 choose-pack-btn" data-pack="The Explorer">Choose The Explorer</button>
+            <button type="button" class="btn btn-navy w-100 choose-pack-btn" data-pack="The Explorer" data-price="279">Choose The Explorer</button>
           </div>
         </div>
       </div>
@@ -219,41 +278,274 @@
     </div>
   </section>
 
+  <!-- Add-ons-->
+  <section id="extras" class="py-5" style="background-color: #f6f6f9;">
+    <div class="container py-4">
+      <div class="text-center mb-5 mx-auto" style="max-width: 650px;">
+        <h2 class="fw-bold display-5 mb-2" style="color: #0e1428;">Add what your room is missing.</h2>
+        <p class="text-muted mb-0">Delivered with your starter pack, at the same time.</p>
+      </div>
 
-  <!-- Table with comparison -->
-<div class="border rounded-3 overflow-auto">
-  <div class="container py-5">
-    <table class="table table-striped mb-0">
-    <thead>
-    <tr>
-      <th scope="col">-</th>
-      <th scope="col">Other shops</th>
-      <th scope="col">Pronto!</th>
-    </tr>
-    </thead>
-    <tbody>
-    <tr>
-      <th scope="row">1</th>
-      <td>Mark</td>
-      <td>Otto</td>
-    </tr>
-    <tr>
-      <th scope="row">2</th>
-      <td>Jacob</td>
-      <td>Thornton</td>
-    </tr>
-    <tr>
-      <th scope="row">3</th>
-      <td>John</td>
-      <td>Doe</td>
-    </tr>
-    </tbody>
-  </table>
+      <div class="row g-4">
+        <!-- City bike -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="extra-card h-100 d-flex flex-column p-3" data-id="bike" data-name="City bike" data-price="159">
+            <div class="extra-img-box mb-3">🚲</div>
+            <span class="extra-badge mb-2">USED</span>
+            <h5 class="extra-title mb-1">City bike</h5>
+            <p class="extra-desc mb-3 flex-grow-1">Used, serviced, with lock &amp; lights</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="extra-price">€159</span>
+              <button type="button" class="extra-add-btn" aria-label="Add City bike">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mini fridge -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="extra-card h-100 d-flex flex-column p-3" data-id="fridge" data-name="Mini fridge (rental)" data-price="69.90">
+            <div class="extra-img-box mb-3">🧊</div>
+            <span class="extra-badge mb-2">RENTAL</span>
+            <h5 class="extra-title mb-1">Mini fridge</h5>
+            <p class="extra-desc mb-3 flex-grow-1">Rental, per semester</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="extra-price">€69.90 <small class="text-muted fw-normal">/ semester</small></span>
+              <button type="button" class="extra-add-btn" aria-label="Add Mini fridge">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- EU adapter -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="extra-card h-100 d-flex flex-column p-3" data-id="adapter" data-name="EU adapter" data-price="12.90">
+            <div class="extra-img-box mb-3">🔌</div>
+            <h5 class="extra-title mb-1">EU adapter</h5>
+            <p class="extra-desc mb-3 flex-grow-1">Works with UK, US &amp; CH plugs</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="extra-price">€12.90</span>
+              <button type="button" class="extra-add-btn" aria-label="Add EU adapter">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desk lamp -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="extra-card h-100 d-flex flex-column p-3" data-id="lamp" data-name="Desk lamp" data-price="11.90">
+            <div class="extra-img-box mb-3">💡</div>
+            <h5 class="extra-title mb-1">Desk lamp</h5>
+            <p class="extra-desc mb-3 flex-grow-1">Warm LED</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="extra-price">€11.90</span>
+              <button type="button" class="extra-add-btn" aria-label="Add Desk lamp">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Charger -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="extra-card h-100 d-flex flex-column p-3" data-id="charger" data-name="Charger & cable" data-price="14.90">
+            <div class="extra-img-box mb-3">⚡</div>
+            <h5 class="extra-title mb-1">Charger &amp; cable</h5>
+            <p class="extra-desc mb-3 flex-grow-1">USB-C charger + cable</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="extra-price">€14.90</span>
+              <button type="button" class="extra-add-btn" aria-label="Add Charger & cable">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Extension cord -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="extra-card h-100 d-flex flex-column p-3" data-id="extension" data-name="Extension cord" data-price="9.90">
+            <div class="extra-img-box mb-3">🔋</div>
+            <h5 class="extra-title mb-1">Extension cord</h5>
+            <p class="extra-desc mb-3 flex-grow-1">3 sockets with switch</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="extra-price">€9.90</span>
+              <button type="button" class="extra-add-btn" aria-label="Add Extension cord">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hamper -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="extra-card h-100 d-flex flex-column p-3" data-id="hamper" data-name="Laundry hamper" data-price="13.90">
+            <div class="extra-img-box mb-3">🧺</div>
+            <h5 class="extra-title mb-1">Laundry hamper</h5>
+            <p class="extra-desc mb-3 flex-grow-1">Foldable</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="extra-price">€13.90</span>
+              <button type="button" class="extra-add-btn" aria-label="Add Laundry hamper">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Broom -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="extra-card h-100 d-flex flex-column p-3" data-id="broom" data-name="Small broom" data-price="8.90">
+            <div class="extra-img-box mb-3">🧹</div>
+            <h5 class="extra-title mb-1">Small broom</h5>
+            <p class="extra-desc mb-3 flex-grow-1">With dustpan</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="extra-price">€8.90</span>
+              <button type="button" class="extra-add-btn" aria-label="Add Small broom">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart -->
+  <button id="floatingCartBtn" type="button" class="floating-cart-pill d-none" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer">
+    <span id="floatingCartText">0 extras · €0.00</span>
+  </button>
+
+  <!-- Cart bootstrap -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartDrawer" aria-labelledby="cartDrawerLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold" id="cartDrawerLabel" style="color: #0e1428;">Your Pronto! Basket</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <ul id="cartItemsList" class="list-group list-group-flush mb-3 flex-grow-1"></ul>
+      <div class="border-top pt-3">
+        <div class="d-flex justify-content-between fw-bold fs-5 mb-3" style="color: #0e1428;">
+          <span>Total</span>
+          <span id="cartTotalPrice">€0.00</span>
+        </div>
+        <button id="clearCartBtn" type="button" class="btn btn-outline-secondary w-100 mb-2 rounded-pill">Clear basket</button>
+        <a href="#order" class="btn btn-pink w-100" data-bs-dismiss="offcanvas">Proceed to Reserve</a>
+      </div>
+    </div>
   </div>
-</div>
 
 
+  <!-- FAQ section -->
+<section id="faq" class="py-5" style="background-color: #f6f6f9;">
+    <div class="container py-4" style="max-width: 820px;">
+      <div class="text-center mb-5">
+        <p class="diff-eyebrow mb-2">FREQUENTLY ASKED QUESTIONS</p>
+        <h2 class="fw-bold display-6 mb-0" style="color: #0e1428;">Got questions? We've got answers.</h2>
+      </div>
 
+      <div class="accordion accordion-flush pronto-faq" id="faqAccordion">
+        <!-- 1 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+              Do I really not need a codice fiscale?
+            </button>
+          </h2>
+          <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Nope! You can order from home and pay with your own card—no Italian phone number or tax code appointment required.
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+              What if I need to change the delivery time?
+            </button>
+          </h2>
+          <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Delayed flight? You can reschedule your one-hour delivery slot for free up to 24 hours before arrival.
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+              Is everything new?
+            </button>
+          </h2>
+          <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Yes, all linens, towels, and kitchenware are brand new. City bikes are used, checked, and serviced, and mini fridges are semester rentals.
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+              What should I pack for Erasmus in Milan?
+            </button>
+          </h2>
+          <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Just your clothes, laptop, documents, and personal items—we'll handle the bulky bedding, towels, and kitchen essentials.
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+              What should I expect in my apartment?
+            </button>
+          </h2>
+          <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Most student rooms in Milan come with a bed frame, mattress, desk, and wardrobe—rarely linens, pillows, or cookware. That's where Pronto! comes in.
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+              What are the payment options?
+            </button>
+          </h2>
+          <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Pay all at once with your international card, or split your starter pack into 3 easy monthly installments.
+            </div>
+          </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">
+              Where do you deliver?
+            </button>
+          </h2>
+          <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              We deliver right to your door anywhere in Milan, including all major student neighborhoods like Città Studi, Navigli, Porta Romana, and Bicocca.
+            </div>
+          </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">
+              Why pick Pronto!?
+            </button>
+          </h2>
+          <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              One order, one exact delivery slot, zero Italian paperwork—so you can skip the IKEA trip and enjoy your first night in Milan.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- Email for ordering -->
   <section id="order" class="py-5 order-pronto text-white">
     <div class="container py-4 text-center" style="max-width: 600px;">
       <h2 class="fw-bold mb-3">Order Your Pack Today</h2>
@@ -266,7 +558,7 @@
     </div>
   </section>
 
-  <!-- 5. FOOTER -->
+  <!-- Footer -->
   <footer class="py-4 border-top text-center text-muted small">
     <div class="container">
       &copy; 2026 Pronto!. Web Communication exam 2026.

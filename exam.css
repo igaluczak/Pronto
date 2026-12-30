@@ -210,3 +210,199 @@ body {
   color: #ffffff;
   transform: translateY(-2px);
 }
+
+/* --- COMPARISON TABLE --- */
+.diff-eyebrow {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--pronto-pink);
+}
+
+.diff-table-wrapper {
+  border: 1px solid #e9ecef;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(14, 20, 40, 0.04);
+}
+
+.diff-table th,
+.diff-table td {
+  padding: 20px 26px;
+  vertical-align: middle;
+  border-bottom: 1px solid #f0f1f5;
+  font-size: 0.96rem;
+}
+
+.diff-table tbody tr:last-child th,
+.diff-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Header row */
+.diff-table thead th {
+  font-weight: 700;
+  color: #5a6070;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e9ecef;
+}
+
+/* Left feature labels */
+.diff-table tbody th {
+  font-weight: 700;
+  color: var(--pronto-navy);
+}
+
+/* Middle "Other shops" column */
+.diff-table tbody td {
+  color: #6c757d;
+}
+
+/* Highlighted "Pronto!" column */
+.diff-table thead th.pronto-col-head {
+  background-color: var(--pronto-pink);
+  color: #ffffff;
+  border-bottom-color: var(--pronto-pink);
+}
+
+.diff-table tbody td.pronto-col {
+  background-color: #fef6f8;
+  color: var(--pronto-navy);
+  font-weight: 600;
+}
+
+
+
+/* --- Extras--- */
+.extra-card {
+  background-color: #ffffff;
+  border: 2px solid transparent;
+  border-radius: 20px;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.extra-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(14, 20, 40, 0.08);
+}
+
+/* Selected state (matches pink outline in screenshot) */
+.extra-card.selected {
+  border-color: var(--pronto-pink);
+}
+
+.extra-img-box {
+  background-color: #fdf0f4;
+  border-radius: 14px;
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+}
+
+.extra-badge {
+  display: inline-block;
+  width: fit-content;
+  background-color: #e3f5e8;
+  color: #1f7a43;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 3px 10px;
+  border-radius: 50px;
+}
+
+.extra-title {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--pronto-navy);
+}
+
+.extra-desc {
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.extra-price {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--pronto-navy);
+}
+
+/* Circular + / ✓ button */
+.extra-add-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background-color: #f1f2f6;
+  color: var(--pronto-navy);
+  font-size: 1.1rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.extra-add-btn:hover {
+  background-color: #e2e4ec;
+}
+
+.extra-card.selected .extra-add-btn {
+  background-color: var(--pronto-pink);
+  color: #ffffff;
+}
+
+/* --- FLOATING CART PILL --- */
+.floating-cart-pill {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 1030;
+  background-color: var(--pronto-navy);
+  color: #ffffff;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 22px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  box-shadow: 0 10px 26px rgba(14, 20, 40, 0.3);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.floating-cart-pill:hover {
+  transform: translateY(-2px);
+  background-color: #1d284b;
+}
+
+/* --- FAQ ACCORDION --- */
+.pronto-faq .accordion-item {
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid #e1e3ea;
+}
+
+.pronto-faq .accordion-button {
+  background-color: transparent;
+  color: var(--pronto-navy);
+  font-weight: 700;
+  font-size: 1.08rem;
+  padding: 22px 4px;
+  box-shadow: none; /* removes Bootstrap's blue focus glow */
+}
+
+.pronto-faq .accordion-button:not(.collapsed) {
+  background-color: transparent;
+  color: var(--pronto-pink);
+  box-shadow: none;
+}
+
+.pronto-faq .accordion-body {
+  padding: 0 4px 22px 4px;
+  color: #5a6070;
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
