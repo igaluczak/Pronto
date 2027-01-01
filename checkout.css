@@ -1,0 +1,58 @@
+/* --- CHECKOUT PAGE --- */
+.checkout-page {
+  background-color: #f6f6f9;
+  color: var(--pronto-navy);
+}
+
+.checkout-title-sans {
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -1.5px;
+  color: var(--pronto-navy);
+}
+
+.checkout-card {
+  background-color: #ffffff;
+  border-radius: 22px;
+  box-shadow: 0 10px 28px rgba(14, 20, 40, 0.06);
+}
+
+.checkout-badge {
+  background-color: var(--pronto-pink);
+  color: #ffffff;
+  font-size: 0.85rem;
+  padding: 6px 12px;
+}
+
+/* Form controls */
+.checkout-card .form-label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--pronto-navy);
+}
+
+.checkout-card .form-control,
+.checkout-card .form-select {
+  border-radius: 12px;
+  border: 1px solid #dfe2ec;
+  padding: 10px 14px;
+}
+
+.checkout-card .form-control:focus,
+.checkout-card .form-select:focus {
+  border-color: var(--pronto-pink);
+  box-shadow: 0 0 0 0.2rem rgba(244, 107, 146, 0.2);
+}
+
+.checkout-card .form-check-input:checked {
+  background-color: var(--pronto-pink);
+  border-color: var(--pronto-pink);
+}
+
+/* Cart list items */
+#checkoutCartList .list-group-item {
+  background-color: transparent;
+  border-color: #f0f1f5;
+  padding: 12px 0;
+}

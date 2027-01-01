@@ -98,8 +98,9 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function saveCart() {
-    setCookie("prontoCart", JSON.stringify(cart), 7);
-  }
+  setCookie("prontoCart", JSON.stringify(cart), 7);
+  localStorage.setItem("prontoCart", JSON.stringify(cart));
+}
 
   function renderCart() {
     // Update extra cards UI (pink border + checkmark)
